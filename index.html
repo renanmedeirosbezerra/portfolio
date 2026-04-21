@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfólio Renan Bezerra</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <a href="#" class="logo">
+        <span>Renan Bezerra</span>
+      </a>
+
+      <ul class="nav-links">
+        <li>
+          <a href="#about">Sobre mim</a>
+        </li>
+        <li>
+          <a href="#education">Formação</a>
+        </li>
+        <li>
+          <a href="#portfolio">Portfólio</a>
+        </li>
+        <li>
+          <a href="#contact">Contato</a>
+        </li>
+      </ul>
+
+      <i class="fa-solid fa-bars" id="menu-icon"></i>
+
+      <button 
+        onclick="window.open('https://github.com/renanmedeirosbezerra/', '_blanck',)" 
+        class="visit-btn">Visite meu Github</button>
+    </header>
+
+    <!-- Seção - Sobre mim -->
+    <section id="about" class="about">
+      <div class="about-container">
+        <img src="images/image.png" alt="" />
+
+        <div class="info-box">
+          <div class="text">
+            <h3>Olá, me chamo</h3>
+            <h1>Renan</h1>
+            <span
+              >Sou estudante de Ciência da Computação, em constante evolução
+              como programador, com interesse nas áreas de dados e backend.
+              Desde o primeiro ano da faculdade, estou em estágio, buscando
+              ganhar experiência prática e aplicar no dia a dia o que aprendo na
+              teoria.
+              <br />
+              <br />
+              No tempo livre, gosto de desenvolver pequenas aplicações e
+              projetos pessoais, tanto para reforçar meu aprendizado quanto para
+              explorar novas ideias e tecnologias.
+            </span>
+          </div>
+
+          <div class="socials">
+            <i onclick="window.open('https://github.com/renanmedeirosbezerra/', '_blanck',)" 
+              class="fa-brands fa-github"></i>
+            <i onclick="window.open('https://www.linkedin.com/in/renanmedeirosbezerra/', '_blanck',)"
+            class="fa-brands fa-linkedin"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção - formação -->
+    <section id="education" class="education">
+      <h2 class="section-title">Formação</h2>
+
+      <div class="education-info">
+        <div class="grid">
+          <div class="grid-card">
+            <i class="fa-solid fa-laptop"></i>
+            <span>Ciência da Computação</span>
+            <h3>UNINTER - 2025 / 2029</h3>
+          </div>
+
+          <div class="grid-card">
+            <i class="fa-solid fa-file-code"></i>
+            <span>Certificação: AWS Cloud Practitioner</span>
+            <h3>03/2026</h3>
+          </div>
+
+          <div class="grid-card">
+            <i class="fa-solid fa-list"></i>
+            <span>Bootcamp GFT Start - Java</span>
+            <h3>08/2025</h3>
+          </div>
+        </div>
+
+        <img src="images/image.png" alt="" />
+      </div>
+    </section>
+
+    <!-- Seção - Projetos GitHub -->
+    <section id="portfolio" class="portfolio">
+      <h2 class="section-title">Projetos</h2>
+
+      <div class="portfolio-grid">
+        <div class="portfolio-card">
+          <h3>Gerenciamento Hospitalar</h3>
+          <p>
+            Projeto desenvolvido com foco em aprendizado e experimentação de uma
+            arquitetura baseada em microsserviços, utilizando Java e Spring
+            Boot. A aplicação simula um sistema de agendamento de consultas e
+            exames, com controle de usuários e níveis de acesso (PACIENTE,
+            MÉDICO e ADMIN).<br />
+            <br />
+            Foram exploradas tecnologias amplamente utilizadas no mercado, como
+            Keycloak, RabbitMQ, Docker e Spring Mail.<br />
+            <br />
+            O objetivo principal foi consolidar conhecimentos em sistemas
+            distribuídos, segurança e integração entre serviços, sem aplicação
+            em ambiente real.
+          </p>
+          <div class="btn-group">
+            <div
+              onclick="
+                window.open(
+                  'https://github.com/renanmedeirosbezerra/gerenciamento-hospitalar',
+                  '_blanck',
+                )
+              "
+              class="btn"
+            >
+              Repositório Github
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card">
+          <h3>Projeto Backend: Envio Rápido API</h3>
+          <p>
+            Projeto desenvolvido com foco em aprendizado prático de backend,
+            utilizando Java e Spring Boot. A aplicação simula um serviço de
+            cálculo de frete, integrando-se a APIs externas para validação de
+            CEP e obtenção de valores com base nas dimensões da encomenda e nos
+            endereços informados.<br />
+            <br />
+            Implementa autenticação e autorização com OAuth, controle de acesso
+            por perfis, e gerenciamento completo de solicitações de envio.
+            Utiliza RabbitMQ para comunicação assíncrona entre serviços e conta
+            com testes unitários para garantir a qualidade e confiabilidade da
+            aplicação.<br />
+            <br />
+            O projeto foi desenvolvido em ambiente simulado com o objetivo de
+            consolidar conhecimentos em integração de sistemas, segurança e boas
+            práticas de backend.
+          </p>
+          <div class="btn-group">
+            <div
+              onclick="
+                window.open(
+                  'https://github.com/renanmedeirosbezerra/envio-rapido-api',
+                  '_blanck',
+                )
+              "
+              class="btn"
+            >
+              Repositório Github
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card">
+          <h3>Projeto Frontend: Ship Easy</h3>
+          <p>
+            Aplicação frontend desenvolvida com Angular com o objetivo de
+            praticar a construção de interfaces modernas e integração com APIs
+            backend.<br />
+            <br />
+            A aplicação consome os serviços do microsserviço de cálculo de
+            frete, permitindo a validação de CEP, simulação de envios e
+            gerenciamento de solicitações.<br />
+            <br />
+            A interface implementa autenticação de usuários com OAuth e JWT,
+            controle de acesso por perfis (USER e ADMIN) e interação com
+            funcionalidades protegidas da API.<br />
+            <br />
+            O projeto foi desenvolvido com foco em boas práticas de
+            desenvolvimento frontend, organização de componentes, consumo de
+            APIs REST e experiência do usuário, em um ambiente de estudo.
+          </p>
+          <div class="btn-group">
+            <div
+              onclick="
+                window.open(
+                  'https://github.com/renanmedeirosbezerra/ship-easy',
+                  '_blanck',
+                )
+              "
+              class="btn"
+            >
+              Repositório Github
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card">
+          <h3>Financial Agent</h3>
+          <p>
+            Aplicação desenvolvida para explorar o uso de agentes inteligentes
+            com LLMs, utilizando o Google ADK e Gemini para criar um assistente
+            capaz de interpretar solicitações de crédito e realizar análises
+            automatizadas.<br />
+            <br />
+            O sistema combina processamento de linguagem natural com um modelo
+            de Machine Learning responsável por avaliar risco de crédito com
+            base em variáveis como renda, dívidas, histórico de atrasos e valor
+            solicitado. A integração é realizada por meio de uma tool
+            personalizada (analyze_credit), permitindo ao agente tomar decisões
+            e fornecer justificativas detalhadas ao usuário.<br />
+            <br />
+            O projeto foi desenvolvido como prática de IA aplicada, integração
+            entre modelos preditivos e LLMs, e construção de agentes autônomos,
+            simulando um cenário real de análise financeira.
+          </p>
+          <div class="btn-group">
+            <div
+              onclick="
+                window.open(
+                  'https://github.com/renanmedeirosbezerra/financial-agent',
+                  '_blanck',
+                )
+              "
+              class="btn"
+            >
+              Repositório Github
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção - contatos -->
+    <section id="contact" class="contact">
+      <form class="input-box" id="contact-form">
+        <h2 class="section-title">Entre em contato</h2>
+
+        <div class="input">
+          <input id="nome" type="text" placeholder="Nome" />
+          <i class="fa-solid fa-address-card"></i>
+        </div>
+
+        <div class="input">
+          <input id="email" type="text" placeholder="exemplo@email.com" />
+          <i class="fa-solid fa-envelope"></i>
+        </div>
+
+        <div class="input-message">
+          <textarea id="mensagem" placeholder="Mensagem"></textarea>
+        </div>
+
+        <button type="submit" class="btn">Enviar</button>
+      </form>
+    </section>
+
+    <footer>
+      <ul>
+        <li>
+          <a href="#about">About</a>
+        </li>
+
+        <li>
+          <a href="#experience">Experience</a>
+        </li>
+
+        <li>
+          <a href="#projects">Projects</a>
+        </li>
+
+        <li>
+          <a href="#contact">Contact</a>
+        </li>
+      </ul>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
